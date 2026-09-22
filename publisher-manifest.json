@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "1787fae1e7ab8921944d0dc3",
+  "owner": "kbhmnhxuf",
+  "repo": "page-8eca6621bae0506e01458707",
+  "title": "云上网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8eca6621bae0506e01458707",
+      "a": "云上网络",
+      "b": "2027官方最新地址导航",
+      "entity": "云上网络",
+      "brand": "云上网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9cc8b138692e1bc2baa18f90732c4891b5ae9f54c2d4406710413f6dd146e589",
+      "content": {
+        "primary_entity": "云上网络",
+        "keyword1": "云上网络",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，Windows、macOS、iOS、Android 与路由器各有对应方案。",
+          "AI_CLIENTS_TITLE": "按设备选对客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑选套餐，再按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，连上云上网络",
+          "AI_DESCRIPTION": "，面向需要海外网络加速的用户提供多档订阅选择。基础版适合个人轻量使用，旗舰版在流量、设备数与流媒体解锁上更均衡，团队版则为多设备和小团队场景准备。按设备安装对应客户端并导入订阅，即可按所选套餐使用。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量到订阅周期，三个角度快速判断适合的版本。",
+          "AI_FEATURES_TITLE": "挑选前先看这几点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、旗舰版 300GB、团队版 1000GB，按日常用量选择即可。",
+          "AI_FEATURE_TEXT_2": "支持 3 至 20 台设备同时在线，按手机、电脑、平板数量确定档位。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "按流量选档位",
+          "AI_FEATURE_TITLE_2": "按设备数定版本",
+          "AI_FEATURE_TITLE_3": "按月付或年付",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端配置的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "云上网络提供多档海外网络加速订阅，覆盖个人轻量使用到团队多设备场景。按设备数量和每月流量选择基础版、旗舰版或团队版，安装对应客户端并导入订阅，即可开始使用所选服务。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐，按流量与设备数匹配",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "月付年付灵活，年付更省",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别 ¥150、¥350、¥850，按设备数与流量选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量需求，在基础版、旗舰版、团队版中确定订阅档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量、流量额度和适用客户端，确认与设备匹配。",
+          "AI_STEP_TEXT_3": "在对应设备安装客户端，按客户端文档导入订阅信息并启动连接。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "云上网络多设备加速",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备，适合轻度使用；旗舰版每月 300GB、支持 5 台设备，含 IPLC 专线游戏加速，适合多设备与游戏场景；团队版每月 1000GB、支持 20 台设备，适合团队协作。",
+          "AI_FAQ_ANSWER_2": "可以在路由器、电脑、手机等设备上安装对应客户端，并按客户端文档导入订阅。具体可同时在线设备数请参考所选套餐的设备数量说明。",
+          "AI_FAQ_ANSWER_3": "可以。在订阅管理中重命名节点或分组，将常用线路排在靠前位置，切换时更直观；多个客户端建议保持节点命名一致，便于统一管理。",
+          "AI_FAQ_ANSWER_4": "按年付更划算，基础版仅需 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。如果只是短期尝试，可先选择月付，后续再根据使用流量续费或升级。",
+          "AI_FAQ_ANSWER_5": "导入订阅前先确认客户端支持订阅链接格式，再按客户端文档逐步添加。若订阅更新失败，可稍后重试或更换网络环境重新导入，并核对订阅是否已启用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐有什么区别，怎么选？",
+          "AI_FAQ_QUESTION_2": "可以在多台设备上同时使用吗？",
+          "AI_FAQ_QUESTION_3": "订阅里的节点可以自己重命名或分组吗？",
+          "AI_FAQ_QUESTION_4": "月付和年付哪个更合适？",
+          "AI_FAQ_QUESTION_5": "导入订阅时需要注意什么？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vavzdpj.cn",
+    "host": "vavzdpj.cn"
+  },
+  "file_hashes": {
+    "index.html": "e96fc45ef1c67c9f047f2fd0fb02179c70b8e72da41c0cfb647e8f7bec1fdef3",
+    "sitemap.xml": "73e906a00b41829147b8e8e1dd3418bdeb823744d65090664877b09749a98b53",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c9b67f58b7e918935d88bdaa4a01fc5cc1ea0fa620935fd0e0d0385da8a783a3",
+    "robots.txt": "1df0250427b0dc8ff4be5bdfc3e66b94e57e43c1c1c4fc0fa585f8cdc46cee03",
+    "50cbbb012424ba5a3d701979242f762f.txt": "032acae6b6a0926bfe241f1c5c1e1938242bb2b0be236a2212ce570ef59d86ce"
+  },
+  "revision": "8149666864363332954628c61dc21ed697edb7325c31b0100c4ea2fed57c5257"
+}
